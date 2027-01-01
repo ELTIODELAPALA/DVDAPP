@@ -1,6 +1,6 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DVDAPP</title><style>body{background:#071633;color:#f5c542;font-family:system-ui;display:grid;place-items:center;min-height:100vh;margin:0}div{text-align:center}</style></head><body><div>⭐<br>Cargando DVDAPP…</div><script>
 (async()=>{
- const PARTES=12, BYTES=8975742, MD5="a56b6dba0ae513f0c2c656baa1fb536b", SHA256="63667a8c91373380bf7a2f08db44e21ac578f966e69e376465c5e8b99b34b1fd";
+ const PARTES=12, BYTES=8975916, MD5="95007f4e7441af8dcc5ca0dd61e52f9a", SHA256="2bacec7545270969b9f8c8e2b66d599467cd9c2a80cf0427af8fbef5fb32c136";
  try{
   let b64="";
   for(let i=1;i<=PARTES;i++){const r=await fetch("partes/parte-"+String(i).padStart(3,"0")+".b64?v="+MD5,{cache:"no-cache"});if(!r.ok)throw new Error("parte "+i);b64+=await r.text();}
