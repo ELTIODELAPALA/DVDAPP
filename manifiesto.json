@@ -1,9 +1,9 @@
 {
   "archivo": "index.html",
-  "bytes": 8974550,
-  "md5": "801b002f94709184bb00bdb8d5b7f777",
-  "sha256": "3aba9a5b337470bd22607845a55111d09f11e6e206f35437b3f564c011b4e5e8",
+  "bytes": 8975472,
+  "md5": "6b17a8ab5c0193e2ed0f08b3283ee9d0",
+  "sha256": "8a34ee7f4f921e961fbbd26b1dbc3f12910b5bef6d8f8d37d56be92253652dbb",
   "partes": 12,
-  "gzip_bytes": 5311119,
-  "base64_bytes": 7174670
+  "gzip_bytes": 5311345,
+  "base64_bytes": 7174978
 }
