@@ -1,13 +1,13 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DVDAPP</title><style>body{background:#071633;color:#f5c542;font-family:system-ui;display:grid;place-items:center;min-height:100vh;margin:0}div{text-align:center}</style></head><body><div>⭐<br>Cargando DVDAPP…</div><script>
 (async()=>{
- const PARTES=12, BYTES=8971728, MD5="e0bccac7d264176d67379e7c9d439467", SHA256="4d18b9b4049362f46b352ad3f7db2f909e97fd6d3f6e06358d00508544215437";
+ const PARTES=12, BYTES=8975358, MD5="32b2981a18f3dafceffcd4a815e38366", SHA256="efe6fbe39d8ac4d4e255ce92cffee7c4c3849e7eace18f51678487c5e4c2a928";
  try{
   let b64="";
   for(let i=1;i<=PARTES;i++){const r=await fetch("partes/parte-"+String(i).padStart(3,"0")+".b64?v="+MD5,{cache:"no-cache"});if(!r.ok)throw new Error("parte "+i);b64+=await r.text();}
   const bin=atob(b64.replace(/\s/g,""));const gz=new Uint8Array(bin.length);
   for(let i=0;i<bin.length;i++)gz[i]=bin.charCodeAt(i);
   const buf=await new Response(new Blob([gz]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();
-  if(buf.byteLength!==BYTES)throw new Error("tamaño "+buf.byteLength);
+  if(buf.byteLength!==BYTES)throw new Error("tamano "+buf.byteLength);
   const hash=[...new Uint8Array(await crypto.subtle.digest("SHA-256",buf))].map(x=>x.toString(16).padStart(2,"0")).join("");
   if(hash!==SHA256)throw new Error("huella no coincide");
   const html=new TextDecoder().decode(buf);
